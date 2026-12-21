@@ -1,1 +1,1 @@
-# Project1_Stone_paper_Scissor_c-
+# Stone_paper_Scissor_c++
